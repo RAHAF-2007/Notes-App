@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Nata Sans", sans-serif;
+    box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #99bccc , #748d94);
+    color: #fff;
+    padding-top: 5%; 
+    padding-left: 10%;
+}
+.container h1.title {
+   display: flex;
+   align-items: center;
+   font-size: 35px;
+   font-weight: 600 ;
+}
+.container h1.title img{
+   width: 60px;
+}
+.container button.edit {
+  border: 0;
+  outline: 0;
+  padding: 15px 20px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+  background: linear-gradient(#ca58b2, #a74391);
+  color: #fff;
+  cursor: pointer;
+  font-size: 17px;
+  transition: 0.5s;
+}
+.container button.edit:hover {
+  background: linear-gradient(#9e438a, #8f3b7d);
+}
+.container button.edit img{
+    width: 25px;
+    margin-right:8px ;
+}
+.input-box {
+    position: relative;
+    outline: none;
+    border: 0;
+    border-radius: 5px;
+    background-color: #fff;
+    width: 100%;
+    max-width: 500px;
+    min-height: 150px;
+    color: #333;
+    padding: 20px;
+    margin: 20px 0;
+}
+.input-box img{
+   position: absolute;
+   right: 15px;
+   bottom: 15px;
+   width: 25px;
+   cursor: pointer;
+}
